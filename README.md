@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 31 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -80,6 +80,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Design & Creative
 
+*   [Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner) - Twenty Gemini CLI workflows for planning campaign imagery, product visuals, and short clips with the public [Giky API](https://gikyapi.com/) model catalog.
 *   [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - Design language skill with 18 commands and curated anti-patterns that makes AI coding agents better at frontend design. Supports Claude Code, Cursor, Codex, Gemini, and more.
 
 ### Meta: Skill Optimization
