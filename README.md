@@ -19,7 +19,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 | Section | What's inside | Count |
 |---------|--------------|-------|
 | [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 31 |
-| [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
+| [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 7 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
 ---
@@ -99,6 +99,7 @@ Open source Model Context Protocol servers that give AI agents live access to ma
 | [cnych/seo-mcp](https://github.com/cnych/seo-mcp) | SEO (Ahrefs data) | 239 |
 | [GeLi2001/shopify-mcp](https://github.com/GeLi2001/shopify-mcp) | Shopify | 195 |
 | [shinzo-labs/hubspot-mcp](https://github.com/shinzo-labs/hubspot-mcp) | HubSpot CRM | 34 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | Schedule posts and track results on TikTok and Instagram accounts operated by human managers. | 2 |
 | [mharnett/mcp-marketing-suite](https://github.com/mharnett/mcp-marketing-suite) | Performance Marketing (Google Ads, Meta, Microsoft, LinkedIn, Reddit, GA4, Search Console, GTM) | 0 |
 
 ---
