@@ -74,6 +74,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [adityaarsharma/youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills) - YouTube MCP server plus 21 video marketing skills for SEO, scripts, analytics, Shorts, batch updates, and WordPress publishing.
 *   [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal Claude Code SEO skill suite covering technical SEO, E-E-A-T, schema, GEO/AEO, backlinks, local SEO, semantic clustering, e-commerce SEO, international SEO, Google APIs, and reporting.
 *   [agencia-conversion/agentic-seo-skills](https://github.com/agencia-conversion/agentic-seo-skills) - Agentic SEO operating system as a Claude Code plugin with DataForSEO workflows, content briefs, technical SEO, and human-approval gates.
+*   [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, structured data, content planning, and link checks.
 
 ### Email & Lifecycle
 
