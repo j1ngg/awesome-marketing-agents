@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 31 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -69,7 +69,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Performance Marketing & SEO
 
-*   [nowork-studio/toprank](https://github.com/nowork-studio/toprank) - Open source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads.
+*   [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open source NotFair plugin (formerly toprank) with Claude Code skills for SEO and GEO plus MCP servers for Google Ads, Meta Ads, Search Console, and GA4.
 *   [cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - Marketing skills for Claude Code covering SEO audits, ad analysis, ad optimization, competitor research, and lead qualification.
 *   [adityaarsharma/youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills) - YouTube MCP server plus 21 video marketing skills for SEO, scripts, analytics, Shorts, batch updates, and WordPress publishing.
 *   [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal Claude Code SEO skill suite covering technical SEO, E-E-A-T, schema, GEO/AEO, backlinks, local SEO, semantic clustering, e-commerce SEO, international SEO, Google APIs, and reporting.
