@@ -102,6 +102,8 @@ Open source Model Context Protocol servers that give AI agents live access to ma
 | [shinzo-labs/hubspot-mcp](https://github.com/shinzo-labs/hubspot-mcp) | HubSpot CRM | 34 |
 | [mharnett/mcp-marketing-suite](https://github.com/mharnett/mcp-marketing-suite) | Performance Marketing (Google Ads, Meta, Microsoft, LinkedIn, Reddit, GA4, Search Console, GTM) | 0 |
 
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | Prepaid Virtual Visa/MC Cards (Ad & SaaS Billing), 150+ eSIMs & 20,000+ Gift Cards | 0 |
+
 ---
 
 ## 🛠 Open Source Frameworks
