@@ -20,7 +20,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 |---------|--------------|-------|
 | [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
-| [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
+| [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 6 |
 
 ---
 
@@ -115,6 +115,7 @@ Frameworks for building custom marketing AI agents.
 | [CrewAI](https://crewai.com/) | Orchestrate role-playing, autonomous AI agents. | — |
 | [AutoGen](https://microsoft.github.io/autogen/) | Microsoft's framework for multi-agent LLM applications. | — |
 | [cgallic/kai-cmo-harness](https://github.com/cgallic/kai-cmo-harness) | Open source AI CMO for Claude Code with marketing skills for SEO, content, email, ads, launches, CRO, AEO/GEO, and AI-search visibility. | 3 |
+| [Orkas](https://orkas.ai/use/content-writing/?source=gh_mktagents) | Open-source desktop workspace for building reusable marketing agents and coordinating product copy, visuals, and content-plan drafts from an approved brief. | 7.7k |
 
 ---
 
