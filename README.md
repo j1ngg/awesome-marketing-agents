@@ -38,6 +38,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [whyashthakker/agent-skills-marketing](https://github.com/whyashthakker/agent-skills-marketing) - Reusable library of agent skills for marketing, creator operations, SEO, GEO, lifecycle, and campaign execution.
 *   [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory) - AI Agent Skills registry and CLI for GTM, technical marketing, and growth automation.
 *   [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) - Claude Code and Cowork plugin with marketing commands, agents, scripts, MCP server references, and eval/QA workflows.
+*   [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) - 32 skills for monitoring posts and comments, drafting replies and scheduling approved LinkedIn content, with a hosted MCP to track sales opportunities through closing.
 *   [realjaymes/marketingagentskills](https://github.com/realjaymes/marketingagentskills) - 27 AI agent skills for marketing tasks, built for Claude Code and similar AI coding assistants.
 *   [hyperfx-ai/marketing-skills](https://github.com/hyperfx-ai/marketing-skills) - Marketing skills for paid ads, social media, SEO, competitor research, creative generation, email, analytics, and more.
 *   [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) - 34 open source marketing skills for Claude Code covering SEO, content, email, ads, analytics, and growth.
