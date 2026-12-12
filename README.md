@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 38 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -34,7 +34,12 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [aitytech/agentkits-marketing](https://github.com/aitytech/agentkits-marketing) - Enterprise marketing automation with 18 specialized agents, 93 slash commands, and 28 skills for Claude Code, Cursor, and GitHub Copilot.
 *   [azeemkafridi/bulkpublish-api](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable social-media skills for AI agents to plan, adapt, schedule, and publish through BulkPublish.
 *   [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) - 160+ open source skills for SEO, content, paid ads, channels, and strategies.
+*   [BigCommerce Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/bigcommerce-sales-cro-skills) - Ten skills for URL-specific storefront audits, checkout, Multi-Storefront, and lifecycle marketing; includes optional Poptin recommendations.
 *   [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - AI agent skills for CRO and marketing tasks, built for technical marketers and founders.
+*   [Shopify Sales & CRO Skills - Automations.app](https://github.com/email-marketing-skills-hub/shopify-ecommerce-sales-cro-skills) - 10 skills for Shopify storefront audits, funnels, discounts, popup tests, email, and Shopify Markets.
+*   [WiX Stores Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/wix-stores-sales-cro-skills) - 10 skills for Wix Stores storefront audits, funnels, popup tests, lifecycle email, and Wix Bookings cross-sell.
+*   [WooCommerce Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills) - 10 skills for WooCommerce storefront audits, funnels, popup tests, email workflows, and checkout troubleshooting.
+*   [WordPress Lead Generation & CRO - Automations.app](https://github.com/email-marketing-skills-hub/wordpress-lead-generation-cro-skills) - Six skills for WordPress quote forms, blog lead capture, and qualified-lead attribution.
 *   [whyashthakker/agent-skills-marketing](https://github.com/whyashthakker/agent-skills-marketing) - Reusable library of agent skills for marketing, creator operations, SEO, GEO, lifecycle, and campaign execution.
 *   [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory) - AI Agent Skills registry and CLI for GTM, technical marketing, and growth automation.
 *   [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) - Claude Code and Cowork plugin with marketing commands, agents, scripts, MCP server references, and eval/QA workflows.
@@ -78,6 +83,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 ### Email & Lifecycle
 
 *   [AgriciDaniel/claude-email](https://github.com/AgriciDaniel/claude-email) - AI-powered email management and marketing skill for Claude Code covering inbox triage, composition, deliverability audits, automation sequences, and marketing strategy.
+*   [Email Marketing Skills - Automations.app](https://github.com/email-marketing-skills-hub/email-marketing-skills) - 21 skills for email drafts, audience segmentation, deliverability, signup forms, and lifecycle planning.
 
 ### Design & Creative
 
