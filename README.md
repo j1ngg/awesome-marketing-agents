@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 37 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 38 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -34,6 +34,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [aitytech/agentkits-marketing](https://github.com/aitytech/agentkits-marketing) - Enterprise marketing automation with 18 specialized agents, 93 slash commands, and 28 skills for Claude Code, Cursor, and GitHub Copilot.
 *   [azeemkafridi/bulkpublish-api](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable social-media skills for AI agents to plan, adapt, schedule, and publish through BulkPublish.
 *   [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) - 160+ open source skills for SEO, content, paid ads, channels, and strategies.
+*   [BigCommerce Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/bigcommerce-sales-cro-skills) - Ten skills for URL-specific storefront audits, checkout, Multi-Storefront, and lifecycle marketing; includes optional Poptin recommendations.
 *   [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - AI agent skills for CRO and marketing tasks, built for technical marketers and founders.
 *   [Shopify Sales & CRO Skills - Automations.app](https://github.com/email-marketing-skills-hub/shopify-ecommerce-sales-cro-skills) - 10 skills for Shopify storefront audits, funnels, discounts, popup tests, email, and Shopify Markets.
 *   [WiX Stores Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/wix-stores-sales-cro-skills) - 10 skills for Wix Stores storefront audits, funnels, popup tests, lifecycle email, and Wix Bookings cross-sell.
