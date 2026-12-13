@@ -69,6 +69,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Performance Marketing & SEO
 
+*   [justrank/seo-geo-rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - Six agent skills for SEO and GEO that audit a site, fix code on a separate branch, prepare free directory submissions with consent and monitor results.
 *   [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open source NotFair plugin (formerly toprank) with Claude Code skills for SEO and GEO plus MCP servers for Google Ads, Meta Ads, Search Console, and GA4.
 *   [cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - Marketing skills for Claude Code covering SEO audits, ad analysis, ad optimization, competitor research, and lead qualification.
 *   [adityaarsharma/youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills) - YouTube MCP server plus 21 video marketing skills for SEO, scripts, analytics, Shorts, batch updates, and WordPress publishing.
