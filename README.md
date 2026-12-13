@@ -101,6 +101,9 @@ Open source Model Context Protocol servers that give AI agents live access to ma
 | [GeLi2001/shopify-mcp](https://github.com/GeLi2001/shopify-mcp) | Shopify | 195 |
 | [shinzo-labs/hubspot-mcp](https://github.com/shinzo-labs/hubspot-mcp) | HubSpot CRM | 34 |
 | [mharnett/mcp-marketing-suite](https://github.com/mharnett/mcp-marketing-suite) | Performance Marketing (Google Ads, Meta, Microsoft, LinkedIn, Reddit, GA4, Search Console, GTM) | 0 |
+| [CancelYourSaas/seo-mcp](https://github.com/CancelYourSaas/seo-mcp) | SEO and site analytics (Search Console, GA4, Bing, IndexNow, AI visibility) | 0 |
+| [CancelYourSaas/publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp) | SEO content publishing (WordPress, Ghost, Notion, Shopify, HubSpot) | 0 |
+| [CancelYourSaas/x-mcp](https://github.com/CancelYourSaas/x-mcp) | X / Twitter post discovery and scheduling | 0 |
 
 ---
 
