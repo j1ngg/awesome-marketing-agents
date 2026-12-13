@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 42 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 43 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -38,6 +38,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - AI agent skills for CRO and marketing tasks, built for technical marketers and founders.
 *   [Popups Design & Copy - Automations.app](https://github.com/email-marketing-skills-hub/popups-design-and-copy-skills) - 8 skills for popup copy, offers, targeting and tests.
 *   [Shopify Sales & CRO Skills - Automations.app](https://github.com/email-marketing-skills-hub/shopify-ecommerce-sales-cro-skills) - 10 skills for Shopify storefront audits, funnels, discounts, popup tests, email, and Shopify Markets.
+*   [Social Media & Scheduling - Automations.app](https://github.com/email-marketing-skills-hub/social-media-and-scheduling-skills) - 10 skills for platform-specific social posts, two-week content calendars, review-ready scheduling CSVs, and performance analysis.
 *   [WiX Stores Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/wix-stores-sales-cro-skills) - 10 skills for Wix Stores storefront audits, funnels, popup tests, lifecycle email, and Wix Bookings cross-sell.
 *   [WooCommerce Sales & CRO - Automations.app](https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills) - 10 skills for WooCommerce storefront audits, funnels, popup tests, email workflows, and checkout troubleshooting.
 *   [WordPress Lead Generation & CRO - Automations.app](https://github.com/email-marketing-skills-hub/wordpress-lead-generation-cro-skills) - Six skills for WordPress quote forms, blog lead capture, and qualified-lead attribution.
