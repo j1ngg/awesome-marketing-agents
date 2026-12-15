@@ -54,6 +54,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### GTM & Launch
 
+*   [heuv-technologies/graviola-skills](https://github.com/heuv-technologies/graviola-skills) - Official Claude Code agent skills for investor research, go-to-market experiments, and hiring, using Graviola workspace data through MCP.
 *   [j1ngg/tech-marketing-framework](https://github.com/j1ngg/tech-marketing-framework) - Developer tools marketing framework for Claude Code and Codex with repeatable skills for content generation, messaging workshops, and autonomous skill optimization.
 *   [j1ngg/launch-framework](https://github.com/j1ngg/launch-framework) - Agent skills for product launch planning and execution.
 *   [tessak22/quiver](https://github.com/tessak22/quiver) - AI-powered GTM command center for product teams.
