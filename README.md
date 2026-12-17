@@ -81,6 +81,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Design & Creative
 
+*   [magichourhq/skills](https://github.com/magichourhq/skills) - MIT-licensed AI media generation skills for Claude Code, Codex, and other agents covering creative image, video, and voice workflows via the Magic Hour MCP server or API.
 *   [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - Design language skill with 18 commands and curated anti-patterns that makes AI coding agents better at frontend design. Supports Claude Code, Cursor, Codex, Gemini, and more.
 
 ### Meta: Skill Optimization
