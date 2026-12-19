@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 33 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -62,6 +62,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [getaero-io/gtm-eng-skills](https://github.com/getaero-io/gtm-eng-skills) - GTM engineering skills for lead enrichment, TAM building, signal discovery, job-change detection, and outbound automation.
 *   [sales-skills/sales](https://github.com/sales-skills/sales) - Claude Code skills for sales, marketing, and GTM workflows including prospecting, outbound, proposals, enrichment, deliverability, and retargeting.
 *   [shawnla90/gtm-coding-agent](https://github.com/shawnla90/gtm-coding-agent) - GTM engine for coding agents with onboarding, educational chapters, templates, and scripts for building a go-to-market operating system.
+*   [hajiparvaneh/telltheai-mcp](https://github.com/hajiparvaneh/telltheai-mcp) - Listing skill and MCP server for TellTheAI, a free organic-only directory AI assistants can search; an agent prepares a product's listing after launch and returns a private review link, and nobody can pay to appear or rank higher.
 
 ### Growth & Viral
 
