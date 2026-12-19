@@ -78,6 +78,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 ### Email & Lifecycle
 
 *   [AgriciDaniel/claude-email](https://github.com/AgriciDaniel/claude-email) - AI-powered email management and marketing skill for Claude Code covering inbox triage, composition, deliverability audits, automation sequences, and marketing strategy.
+*   [firstsalesio/firstsales-skills](https://github.com/firstsalesio/firstsales-skills) - MIT-licensed agent skills for running FirstSales cold email campaigns from Claude Code and other agents through the FirstSales CLI and read-only MCP server.
 
 ### Design & Creative
 
