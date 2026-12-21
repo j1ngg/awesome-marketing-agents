@@ -81,6 +81,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Design & Creative
 
+*   [Maestro Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) - Turns an approved campaign brief and reference assets into a narrated, captioned video draft with a separate task ID for each revision. Uses a metered Ace Data Cloud API.
 *   [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - Design language skill with 18 commands and curated anti-patterns that makes AI coding agents better at frontend design. Supports Claude Code, Cursor, Codex, Gemini, and more.
 
 ### Meta: Skill Optimization
