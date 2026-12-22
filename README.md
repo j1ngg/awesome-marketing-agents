@@ -62,6 +62,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 *   [getaero-io/gtm-eng-skills](https://github.com/getaero-io/gtm-eng-skills) - GTM engineering skills for lead enrichment, TAM building, signal discovery, job-change detection, and outbound automation.
 *   [sales-skills/sales](https://github.com/sales-skills/sales) - Claude Code skills for sales, marketing, and GTM workflows including prospecting, outbound, proposals, enrichment, deliverability, and retargeting.
 *   [shawnla90/gtm-coding-agent](https://github.com/shawnla90/gtm-coding-agent) - GTM engine for coding agents with onboarding, educational chapters, templates, and scripts for building a go-to-market operating system.
+*   [Firmable/firmable-mcp-gtm-skills](https://github.com/Firmable/firmable-mcp-gtm-skills) - 22 GTM skills for Claude Code and other MCP clients built on the Firmable MCP: account briefs, lookalikes, CRM checks and market sizing.
 
 ### Growth & Viral
 
