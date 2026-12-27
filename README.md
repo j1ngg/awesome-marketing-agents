@@ -18,7 +18,7 @@ A curated list of marketing AI agent skills, MCP servers, and open source framew
 
 | Section | What's inside | Count |
 |---------|--------------|-------|
-| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 32 |
+| [Agent Skills](#-agent-skills) | Prompts, workflows, and skill files for marketing agents | 33 |
 | [MCP Servers](#-mcp-servers) | Open source MCP servers for marketing platforms | 6 |
 | [Frameworks](#-open-source-frameworks) | Agent frameworks for building custom marketing agents | 5 |
 
@@ -51,6 +51,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 ### Content & Editorial
 
 *   [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) - Claude Code blog skill suite with sub-skills and agents for content strategy, blog writing, Google rankings, and AI citations.
+*   [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent) - Codex plugin for [Xyper Market](https://xyper.market) campaign participation, social content submissions, and eligible reward claims.
 
 ### GTM & Launch
 
