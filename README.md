@@ -115,6 +115,7 @@ Frameworks for building custom marketing AI agents.
 | [CrewAI](https://crewai.com/) | Orchestrate role-playing, autonomous AI agents. | — |
 | [AutoGen](https://microsoft.github.io/autogen/) | Microsoft's framework for multi-agent LLM applications. | — |
 | [cgallic/kai-cmo-harness](https://github.com/cgallic/kai-cmo-harness) | Open source AI CMO for Claude Code with marketing skills for SEO, content, email, ads, launches, CRO, AEO/GEO, and AI-search visibility. | 3 |
+| [Open Marketing Agency](https://github.com/useoma/openmarketing.agency) | Open source, self-hosted autonomous AI marketing agency built on Hermes Agent that runs all kinds of marketing end to end (SEO, social, UGC, email, launches like Product Hunt, tutorials, and custom campaigns from plain-language requests), measures what worked, and iterates, on your own server with your own model key and human approval by default (Apache-2.0, [website](https://openmarketing.agency)). | — |
 
 ---
 
