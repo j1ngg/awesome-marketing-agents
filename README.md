@@ -30,6 +30,8 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Multi-Skill Collections
 
+*   [vishal-growth-marketing/Agent-A](https://github.com/vishal-growth-marketing/Agent-A) - Claude plugin with 13 marketing skills for research, SEO, content and demand generation, plus review roles that log caught mistakes.
+
 *   [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) - 144 open source AI marketing skills covering growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation.
 *   [aitytech/agentkits-marketing](https://github.com/aitytech/agentkits-marketing) - Enterprise marketing automation with 18 specialized agents, 93 slash commands, and 28 skills for Claude Code, Cursor, and GitHub Copilot.
 *   [azeemkafridi/bulkpublish-api](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable social-media skills for AI agents to plan, adapt, schedule, and publish through BulkPublish.
