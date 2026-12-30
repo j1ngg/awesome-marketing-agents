@@ -77,6 +77,7 @@ Collections of instructions, prompts, and workflows that give AI agents specific
 
 ### Email & Lifecycle
 
+*   [808enzo/chappie](https://github.com/808enzo/chappie) - 35 skills for lifecycle marketing, email deliverability, win-back campaigns and retention measurement.
 *   [AgriciDaniel/claude-email](https://github.com/AgriciDaniel/claude-email) - AI-powered email management and marketing skill for Claude Code covering inbox triage, composition, deliverability audits, automation sequences, and marketing strategy.
 
 ### Design & Creative
